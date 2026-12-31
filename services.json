@@ -1,0 +1,9 @@
+{
+  "images": "notes-container",
+  "config": "team-c-config",
+  "folder": "notes",
+  "services": [
+    {"name": "web", "path": "web", "type": "node"},
+    {"name": "notes-service", "path": "notes-service", "type": "java"}
+  ]
+}
